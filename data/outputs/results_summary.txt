@@ -1,0 +1,17 @@
+Dog Breed Classifier Results
+============================
+Dataset: data/pet_images
+Images: 40 (30 dogs, 10 non-dogs)
+
+Model    Overall Match  Dog Accuracy  Breed Accuracy  Non-Dog Accuracy
+resnet   82.5%           100.0%         90.0%            90.0%
+alexnet  75.0%           100.0%         80.0%            100.0%
+vgg      87.5%           100.0%         93.33%           100.0%
+
+Best model: vgg
+Smoke test: Collie_03797.jpg -> collie
+
+Incorrect dog-breed classifications
+resnet: Beagle_01170.jpg -> walker hound, Golden_retriever_05182.jpg -> leonberg, Great_pyrenees_05367.jpg -> kuvasz
+alexnet: Beagle_01141.jpg -> english foxhound, Beagle_01170.jpg -> walker hound, Boston_terrier_02285.jpg -> basenji, Golden_retriever_05182.jpg -> tibetan mastiff, Golden_retriever_05257.jpg -> afghan hound, Great_pyrenees_05367.jpg -> kuvasz
+vgg: Beagle_01170.jpg -> walker hound, Great_pyrenees_05367.jpg -> kuvasz
